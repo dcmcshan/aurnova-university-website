@@ -1,0 +1,40 @@
+{
+  "name": "aurnova-university-website",
+  "version": "1.0.0",
+  "description": "A modern, responsive website for Aurnova University",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build process needed for static site'",
+    "deploy": "./deploy.sh",
+    "lint": "echo 'Add linting tools as needed'",
+    "test": "echo 'Add testing tools as needed'"
+  },
+  "keywords": [
+    "university",
+    "education",
+    "website",
+    "responsive",
+    "html5",
+    "css3",
+    "javascript"
+  ],
+  "author": "Aurnova University",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/username/aurnova-university-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/username/aurnova-university-website/issues"
+  },
+  "homepage": "https://username.github.io/aurnova-university-website",
+  "devDependencies": {},
+  "dependencies": {},
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
